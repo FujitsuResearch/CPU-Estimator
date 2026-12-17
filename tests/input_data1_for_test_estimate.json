@@ -1,0 +1,1592 @@
+{
+  "SamplingFrequency": 100,
+  "cores": 72,
+  "function_info": {
+    "(ApplicationTotal)": [
+      {
+        "cycles": {
+          "samples": 703,
+          "period": 22745298758
+        }
+      },
+      {
+        "instructions": {
+          "samples": 706,
+          "period": 50565155265
+        }
+      },
+      {
+        "branches": {
+          "samples": 672,
+          "period": 5028775094
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 499,
+          "period": 128427383
+        }
+      }
+    ],
+    "pow@@GLIBC_2.29": [
+      {
+        "cycles": {
+          "samples": 213,
+          "period": 7162950725
+        }
+      },
+      {
+        "instructions": {
+          "samples": 161,
+          "period": 18249617978
+        }
+      },
+      {
+        "branches": {
+          "samples": 140,
+          "period": 1517126435
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 125,
+          "period": 757689
+        }
+      }
+    ],
+    "_Z9function7v._omp_fn.1": [
+      {
+        "cycles": {
+          "samples": 134,
+          "period": 4389137588
+        }
+      },
+      {
+        "instructions": {
+          "samples": 132,
+          "period": 2018384460
+        }
+      },
+      {
+        "branches": {
+          "samples": 123,
+          "period": 98496181
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 133,
+          "period": 124909250
+        }
+      }
+    ],
+    "_Z9function9v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 77,
+          "period": 2652964622
+        }
+      },
+      {
+        "instructions": {
+          "samples": 75,
+          "period": 6018545518
+        }
+      },
+      {
+        "branches": {
+          "samples": 65,
+          "period": 573980298
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 50,
+          "period": 312928
+        }
+      }
+    ],
+    "main._omp_fn.1": [
+      {
+        "cycles": {
+          "samples": 63,
+          "period": 2138038111
+        }
+      },
+      {
+        "instructions": {
+          "samples": 62,
+          "period": 2305570218
+        }
+      },
+      {
+        "branches": {
+          "samples": 58,
+          "period": 160275486
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 21,
+          "period": 152452
+        }
+      }
+    ],
+    "_Z9function6v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 26,
+          "period": 974519856
+        }
+      },
+      {
+        "instructions": {
+          "samples": 24,
+          "period": 892657281
+        }
+      },
+      {
+        "branches": {
+          "samples": 23,
+          "period": 76665333
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 19,
+          "period": 141833
+        }
+      }
+    ],
+    "__sin": [
+      {
+        "cycles": {
+          "samples": 29,
+          "period": 958892595
+        }
+      },
+      {
+        "instructions": {
+          "samples": 62,
+          "period": 6964223358
+        }
+      },
+      {
+        "branches": {
+          "samples": 76,
+          "period": 843819987
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 16,
+          "period": 297064
+        }
+      }
+    ],
+    "__cos": [
+      {
+        "cycles": {
+          "samples": 23,
+          "period": 762238093
+        }
+      },
+      {
+        "instructions": {
+          "samples": 34,
+          "period": 3807685099
+        }
+      },
+      {
+        "branches": {
+          "samples": 41,
+          "period": 436950790
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 18,
+          "period": 140592
+        }
+      }
+    ],
+    "log@@GLIBC_2.29": [
+      {
+        "cycles": {
+          "samples": 21,
+          "period": 697564377
+        }
+      },
+      {
+        "instructions": {
+          "samples": 17,
+          "period": 1483631929
+        }
+      },
+      {
+        "branches": {
+          "samples": 27,
+          "period": 226957321
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 15,
+          "period": 83529
+        }
+      }
+    ],
+    "_Z9function4v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 19,
+          "period": 623807206
+        }
+      },
+      {
+        "instructions": {
+          "samples": 20,
+          "period": 2651715783
+        }
+      },
+      {
+        "branches": {
+          "samples": 20,
+          "period": 263837776
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 4,
+          "period": 168391
+        }
+      }
+    ],
+    "_Z9function2v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 10,
+          "period": 521517448
+        }
+      },
+      {
+        "instructions": {
+          "samples": 14,
+          "period": 574475966
+        }
+      },
+      {
+        "branches": {
+          "samples": 10,
+          "period": 33633506
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 8,
+          "period": 69131
+        }
+      }
+    ],
+    "_Z10function10v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 13,
+          "period": 422279943
+        }
+      },
+      {
+        "instructions": {
+          "samples": 11,
+          "period": 407547895
+        }
+      },
+      {
+        "branches": {
+          "samples": 11,
+          "period": 47335923
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "exp@@GLIBC_2.29": [
+      {
+        "cycles": {
+          "samples": 11,
+          "period": 349837026
+        }
+      },
+      {
+        "instructions": {
+          "samples": 19,
+          "period": 1515765044
+        }
+      },
+      {
+        "branches": {
+          "samples": 17,
+          "period": 148796221
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 7,
+          "period": 83910
+        }
+      }
+    ],
+    "_Z9function7v": [
+      {
+        "cycles": {
+          "samples": 4,
+          "period": 243350892
+        }
+      },
+      {
+        "instructions": {
+          "samples": 5,
+          "period": 560367813
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 208297097
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_Z9function8v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 181484262
+        }
+      },
+      {
+        "instructions": {
+          "samples": 4,
+          "period": 453006665
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "get_page_from_freelist": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 164623622
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "__pi_clear_page": [
+      {
+        "cycles": {
+          "samples": 4,
+          "period": 100561085
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 193202358
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 2,
+          "period": 353649
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_raw_spin_unlock_irqrestore": [
+      {
+        "cycles": {
+          "samples": 4,
+          "period": 69833089
+        }
+      },
+      {
+        "instructions": {
+          "samples": 2,
+          "period": 105993683
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 5815514
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 6,
+          "period": 117491
+        }
+      }
+    ],
+    "exp@plt": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 66573689
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 5558
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_Z9function5v._omp_fn.0": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 66221443
+        }
+      },
+      {
+        "instructions": {
+          "samples": 6,
+          "period": 671952438
+        }
+      },
+      {
+        "branches": {
+          "samples": 8,
+          "period": 86657290
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 2,
+          "period": 12123
+        }
+      }
+    ],
+    "_Z9function3v": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 65460993
+        }
+      },
+      {
+        "instructions": {
+          "samples": 7,
+          "period": 632048617
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 21777379
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 50533
+        }
+      }
+    ],
+    "handle_mm_fault": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 33486179
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 70274064
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 267160
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "log@plt": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 33217926
+        }
+      },
+      {
+        "instructions": {
+          "samples": 2,
+          "period": 159564104
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 17434447
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "cos@plt": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 33116904
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 111955040
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 6070
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "pow@plt": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 33112233
+        }
+      },
+      {
+        "instructions": {
+          "samples": 2,
+          "period": 223970002
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 10830143
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_Z9function3v._omp_fn.1": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 212515
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 413734
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 520393
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "unmap_region": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 147012
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "__anon_vma_prepare": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 146992
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "do_notify_resume": [
+      {
+        "cycles": {
+          "samples": 5,
+          "period": 1289
+        }
+      },
+      {
+        "instructions": {
+          "samples": 5,
+          "period": 2086
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 478
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 16,
+          "period": 92505
+        }
+      }
+    ],
+    "futex_wait": [
+      {
+        "cycles": {
+          "samples": 3,
+          "period": 511
+        }
+      },
+      {
+        "instructions": {
+          "samples": 3,
+          "period": 917
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 1
+        }
+      }
+    ],
+    "get_random_u16": [
+      {
+        "cycles": {
+          "samples": 5,
+          "period": 323
+        }
+      },
+      {
+        "instructions": {
+          "samples": 5,
+          "period": 488
+        }
+      },
+      {
+        "branches": {
+          "samples": 4,
+          "period": 4
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 4,
+          "period": 4
+        }
+      }
+    ],
+    "blkcg_maybe_throttle_current": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 188
+        }
+      },
+      {
+        "instructions": {
+          "samples": 2,
+          "period": 342
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 364
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 1
+        }
+      }
+    ],
+    "finish_task_switch.isra.0": [
+      {
+        "cycles": {
+          "samples": 12,
+          "period": 12
+        }
+      },
+      {
+        "instructions": {
+          "samples": 12,
+          "period": 12
+        }
+      },
+      {
+        "branches": {
+          "samples": 12,
+          "period": 12
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 12,
+          "period": 12
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "cycles": {
+          "samples": 4,
+          "period": 4
+        }
+      },
+      {
+        "instructions": {
+          "samples": 4,
+          "period": 4
+        }
+      },
+      {
+        "branches": {
+          "samples": 4,
+          "period": 4
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 4,
+          "period": 4
+        }
+      }
+    ],
+    "futex_unqueue": [
+      {
+        "cycles": {
+          "samples": 2,
+          "period": 2
+        }
+      },
+      {
+        "instructions": {
+          "samples": 2,
+          "period": 2
+        }
+      },
+      {
+        "branches": {
+          "samples": 2,
+          "period": 2
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 2,
+          "period": 2
+        }
+      }
+    ],
+    "__futex_wait": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 1
+        }
+      }
+    ],
+    "__schedule": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 1
+        }
+      }
+    ],
+    "invoke_syscall.constprop.0": [
+      {
+        "cycles": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 1
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 1
+        }
+      }
+    ],
+    "sin@plt": [
+      {
+        "instructions": {
+          "samples": 3,
+          "period": 335968532
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 10831287
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 6031
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_Z9function3v._omp_fn.0": [
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 158981802
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 20957105
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "rmqueue": [
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 81173626
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_Z9function7v._omp_fn.0": [
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 78999586
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "_raw_spin_unlock_irq": [
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 30368201
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 3,
+          "period": 16719
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "zap_pte_range": [
+      {
+        "instructions": {
+          "samples": 1,
+          "period": 292975
+        }
+      },
+      {
+        "branches": {
+          "samples": 1,
+          "period": 329654
+        }
+      },
+      {
+        "cache-misses": {
+          "samples": 3,
+          "period": 12227
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "el0_da": [
+      {
+        "branches": {
+          "samples": 1,
+          "period": 21428624
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "__mod_memcg_lruvec_state": [
+      {
+        "branches": {
+          "samples": 1,
+          "period": 2547063
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "fpsimd_load_state": [
+      {
+        "branches": {
+          "samples": 3,
+          "period": 1410
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "syscall": [
+      {
+        "branches": {
+          "samples": 2,
+          "period": 1031
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "0x0000000000019c98": [
+      {
+        "branches": {
+          "samples": 1,
+          "period": 559
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "fpsimd_restore_current_state": [
+      {
+        "branches": {
+          "samples": 1,
+          "period": 455
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "mem_cgroup_commit_charge": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 397849
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "handle_softirqs": [
+      {
+        "cache-misses": {
+          "samples": 9,
+          "period": 178122
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "free_swap_cache": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 41203
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "update_sg_lb_stats": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 6033
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "0x00000000000202a0": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 5536
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "do_lookup_x": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 5416
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "perf_iterate_ctx": [
+      {
+        "cache-misses": {
+          "samples": 2,
+          "period": 1080
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "wake_q_add_safe": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 711
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "0x00000000000202dc": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 621
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "0x00000000000202a8": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 559
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ],
+    "0x00000000000202e8": [
+      {
+        "cache-misses": {
+          "samples": 1,
+          "period": 551
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      },
+      {
+        "(NONE)": {
+          "samples": 0,
+          "period": 0
+        }
+      }
+    ]
+  }
+}

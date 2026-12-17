@@ -1,0 +1,1485 @@
+{
+  "measured_info": {
+    "source_cpu": "Measurement",
+    "estimate_cpu": "Estimated",
+    "high_core": {
+      "cores": 72,
+      "function_info": {
+        "(ApplicationTotal)": {
+          "time": 7.03,
+          "period": [
+            {
+              "cycles": 22745298758
+            },
+            {
+              "instructions": 50565155265
+            },
+            {
+              "branches": 5028775094
+            },
+            {
+              "cache-misses": 128427383
+            }
+          ]
+        },
+        "pow@@GLIBC_2.29": {
+          "time": 2.13,
+          "period": [
+            {
+              "cycles": 7162950725
+            },
+            {
+              "instructions": 18249617978
+            },
+            {
+              "branches": 1517126435
+            },
+            {
+              "cache-misses": 757689
+            }
+          ]
+        },
+        "function7() [clone ._omp_fn.1]": {
+          "time": 1.34,
+          "period": [
+            {
+              "cycles": 4389137588
+            },
+            {
+              "instructions": 2018384460
+            },
+            {
+              "branches": 98496181
+            },
+            {
+              "cache-misses": 124909250
+            }
+          ]
+        },
+        "function9() [clone ._omp_fn.0]": {
+          "time": 0.77,
+          "period": [
+            {
+              "cycles": 2652964622
+            },
+            {
+              "instructions": 6018545518
+            },
+            {
+              "branches": 573980298
+            },
+            {
+              "cache-misses": 312928
+            }
+          ]
+        },
+        "main._omp_fn.1": {
+          "time": 0.63,
+          "period": [
+            {
+              "cycles": 2138038111
+            },
+            {
+              "instructions": 2305570218
+            },
+            {
+              "branches": 160275486
+            },
+            {
+              "cache-misses": 152452
+            }
+          ]
+        },
+        "function6() [clone ._omp_fn.0]": {
+          "time": 0.26,
+          "period": [
+            {
+              "cycles": 974519856
+            },
+            {
+              "instructions": 892657281
+            },
+            {
+              "branches": 76665333
+            },
+            {
+              "cache-misses": 141833
+            }
+          ]
+        },
+        "__sin": {
+          "time": 0.29,
+          "period": [
+            {
+              "cycles": 958892595
+            },
+            {
+              "instructions": 6964223358
+            },
+            {
+              "branches": 843819987
+            },
+            {
+              "cache-misses": 297064
+            }
+          ]
+        },
+        "__cos": {
+          "time": 0.23,
+          "period": [
+            {
+              "cycles": 762238093
+            },
+            {
+              "instructions": 3807685099
+            },
+            {
+              "branches": 436950790
+            },
+            {
+              "cache-misses": 140592
+            }
+          ]
+        },
+        "log@@GLIBC_2.29": {
+          "time": 0.21,
+          "period": [
+            {
+              "cycles": 697564377
+            },
+            {
+              "instructions": 1483631929
+            },
+            {
+              "branches": 226957321
+            },
+            {
+              "cache-misses": 83529
+            }
+          ]
+        },
+        "function4() [clone ._omp_fn.0]": {
+          "time": 0.19,
+          "period": [
+            {
+              "cycles": 623807206
+            },
+            {
+              "instructions": 2651715783
+            },
+            {
+              "branches": 263837776
+            },
+            {
+              "cache-misses": 168391
+            }
+          ]
+        },
+        "function2() [clone ._omp_fn.0]": {
+          "time": 0.1,
+          "period": [
+            {
+              "cycles": 521517448
+            },
+            {
+              "instructions": 574475966
+            },
+            {
+              "branches": 33633506
+            },
+            {
+              "cache-misses": 69131
+            }
+          ]
+        },
+        "function10() [clone ._omp_fn.0]": {
+          "time": 0.13,
+          "period": [
+            {
+              "cycles": 422279943
+            },
+            {
+              "instructions": 407547895
+            },
+            {
+              "branches": 47335923
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "exp@@GLIBC_2.29": {
+          "time": 0.11,
+          "period": [
+            {
+              "cycles": 349837026
+            },
+            {
+              "instructions": 1515765044
+            },
+            {
+              "branches": 148796221
+            },
+            {
+              "cache-misses": 83910
+            }
+          ]
+        },
+        "function7()": {
+          "time": 0.04,
+          "period": [
+            {
+              "cycles": 243350892
+            },
+            {
+              "instructions": 560367813
+            },
+            {
+              "branches": 208297097
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "function8() [clone ._omp_fn.0]": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 181484262
+            },
+            {
+              "instructions": 453006665
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "get_page_from_freelist": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 164623622
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "__pi_clear_page": {
+          "time": 0.04,
+          "period": [
+            {
+              "cycles": 100561085
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 193202358
+            },
+            {
+              "cache-misses": 353649
+            }
+          ]
+        },
+        "_raw_spin_unlock_irqrestore": {
+          "time": 0.04,
+          "period": [
+            {
+              "cycles": 69833089
+            },
+            {
+              "instructions": 105993683
+            },
+            {
+              "branches": 5815514
+            },
+            {
+              "cache-misses": 117491
+            }
+          ]
+        },
+        "exp@plt": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 66573689
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 5558
+            }
+          ]
+        },
+        "function5() [clone ._omp_fn.0]": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 66221443
+            },
+            {
+              "instructions": 671952438
+            },
+            {
+              "branches": 86657290
+            },
+            {
+              "cache-misses": 12123
+            }
+          ]
+        },
+        "function3()": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 65460993
+            },
+            {
+              "instructions": 632048617
+            },
+            {
+              "branches": 21777379
+            },
+            {
+              "cache-misses": 50533
+            }
+          ]
+        },
+        "handle_mm_fault": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 33486179
+            },
+            {
+              "instructions": 70274064
+            },
+            {
+              "branches": 267160
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "log@plt": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 33217926
+            },
+            {
+              "instructions": 159564104
+            },
+            {
+              "branches": 17434447
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "cos@plt": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 33116904
+            },
+            {
+              "instructions": 111955040
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 6070
+            }
+          ]
+        },
+        "pow@plt": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 33112233
+            },
+            {
+              "instructions": 223970002
+            },
+            {
+              "branches": 10830143
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "function3() [clone ._omp_fn.1]": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 212515
+            },
+            {
+              "instructions": 413734
+            },
+            {
+              "branches": 520393
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "unmap_region": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 147012
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "__anon_vma_prepare": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 146992
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "do_notify_resume": {
+          "time": 0.05,
+          "period": [
+            {
+              "cycles": 1289
+            },
+            {
+              "instructions": 2086
+            },
+            {
+              "branches": 478
+            },
+            {
+              "cache-misses": 92505
+            }
+          ]
+        },
+        "futex_wait": {
+          "time": 0.03,
+          "period": [
+            {
+              "cycles": 511
+            },
+            {
+              "instructions": 917
+            },
+            {
+              "branches": 1
+            },
+            {
+              "cache-misses": 1
+            }
+          ]
+        },
+        "get_random_u16": {
+          "time": 0.05,
+          "period": [
+            {
+              "cycles": 323
+            },
+            {
+              "instructions": 488
+            },
+            {
+              "branches": 4
+            },
+            {
+              "cache-misses": 4
+            }
+          ]
+        },
+        "blkcg_maybe_throttle_current": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 188
+            },
+            {
+              "instructions": 342
+            },
+            {
+              "branches": 364
+            },
+            {
+              "cache-misses": 1
+            }
+          ]
+        },
+        "finish_task_switch.isra.0": {
+          "time": 0.12,
+          "period": [
+            {
+              "cycles": 12
+            },
+            {
+              "instructions": 12
+            },
+            {
+              "branches": 12
+            },
+            {
+              "cache-misses": 12
+            }
+          ]
+        },
+        "schedule": {
+          "time": 0.04,
+          "period": [
+            {
+              "cycles": 4
+            },
+            {
+              "instructions": 4
+            },
+            {
+              "branches": 4
+            },
+            {
+              "cache-misses": 4
+            }
+          ]
+        },
+        "futex_unqueue": {
+          "time": 0.02,
+          "period": [
+            {
+              "cycles": 2
+            },
+            {
+              "instructions": 2
+            },
+            {
+              "branches": 2
+            },
+            {
+              "cache-misses": 2
+            }
+          ]
+        },
+        "__futex_wait": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 1
+            },
+            {
+              "instructions": 1
+            },
+            {
+              "branches": 1
+            },
+            {
+              "cache-misses": 1
+            }
+          ]
+        },
+        "__schedule": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 1
+            },
+            {
+              "instructions": 1
+            },
+            {
+              "branches": 1
+            },
+            {
+              "cache-misses": 1
+            }
+          ]
+        },
+        "invoke_syscall.constprop.0": {
+          "time": 0.01,
+          "period": [
+            {
+              "cycles": 1
+            },
+            {
+              "instructions": 1
+            },
+            {
+              "branches": 1
+            },
+            {
+              "cache-misses": 1
+            }
+          ]
+        },
+        "sin@plt": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 335968532
+            },
+            {
+              "branches": 10831287
+            },
+            {
+              "cache-misses": 6031
+            }
+          ]
+        },
+        "function3() [clone ._omp_fn.0]": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 158981802
+            },
+            {
+              "branches": 20957105
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "rmqueue": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 81173626
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "function7() [clone ._omp_fn.0]": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 78999586
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "_raw_spin_unlock_irq": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 30368201
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 16719
+            }
+          ]
+        },
+        "zap_pte_range": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 292975
+            },
+            {
+              "branches": 329654
+            },
+            {
+              "cache-misses": 12227
+            }
+          ]
+        },
+        "el0_da": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 21428624
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "__mod_memcg_lruvec_state": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 2547063
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "fpsimd_load_state": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 1410
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "syscall": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 1031
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "0x0000000000019c98": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 559
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "fpsimd_restore_current_state": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 455
+            },
+            {
+              "cache-misses": 0
+            }
+          ]
+        },
+        "mem_cgroup_commit_charge": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 397849
+            }
+          ]
+        },
+        "handle_softirqs": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 178122
+            }
+          ]
+        },
+        "free_swap_cache": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 41203
+            }
+          ]
+        },
+        "update_sg_lb_stats": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 6033
+            }
+          ]
+        },
+        "0x00000000000202a0": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 5536
+            }
+          ]
+        },
+        "do_lookup_x": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 5416
+            }
+          ]
+        },
+        "perf_iterate_ctx": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 1080
+            }
+          ]
+        },
+        "wake_q_add_safe": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 711
+            }
+          ]
+        },
+        "0x00000000000202dc": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 621
+            }
+          ]
+        },
+        "0x00000000000202a8": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 559
+            }
+          ]
+        },
+        "0x00000000000202e8": {
+          "time": 0,
+          "period": [
+            {
+              "cycles": 0
+            },
+            {
+              "instructions": 0
+            },
+            {
+              "branches": 0
+            },
+            {
+              "cache-misses": 551
+            }
+          ]
+        }
+      }
+    },
+    "low_core": {
+      "cores": 36,
+      "function_info": {
+        "(ApplicationTotal)": {
+          "time": 12.19
+        },
+        "pow@@GLIBC_2.29": {
+          "time": 3.6
+        },
+        "function7() [clone ._omp_fn.1]": {
+          "time": 1.21
+        },
+        "function9() [clone ._omp_fn.0]": {
+          "time": 1.69
+        },
+        "main._omp_fn.1": {
+          "time": 1.32
+        },
+        "function6() [clone ._omp_fn.0]": {
+          "time": 0.62
+        },
+        "__sin": {
+          "time": 0.5
+        },
+        "__cos": {
+          "time": 0.6
+        },
+        "log@@GLIBC_2.29": {
+          "time": 0.4
+        },
+        "function4() [clone ._omp_fn.0]": {
+          "time": 0.38
+        },
+        "function2() [clone ._omp_fn.0]": {
+          "time": 0.66
+        },
+        "function10() [clone ._omp_fn.0]": {
+          "time": 0.2
+        },
+        "exp@@GLIBC_2.29": {
+          "time": 0.19
+        },
+        "function7()": {
+          "time": 0.03
+        },
+        "function8() [clone ._omp_fn.0]": {
+          "time": 0.08
+        },
+        "get_page_from_freelist": {
+          "time": 0.01
+        },
+        "__pi_clear_page": {
+          "time": 0.05
+        },
+        "_raw_spin_unlock_irqrestore": {
+          "time": 0
+        },
+        "exp@plt": {
+          "time": 0
+        },
+        "function5() [clone ._omp_fn.0]": {
+          "time": 0.12
+        },
+        "function3()": {
+          "time": 0.01
+        },
+        "handle_mm_fault": {
+          "time": 0.01
+        },
+        "log@plt": {
+          "time": 0
+        },
+        "cos@plt": {
+          "time": 0.02
+        },
+        "pow@plt": {
+          "time": 0.04
+        },
+        "function3() [clone ._omp_fn.1]": {
+          "time": 0.01
+        },
+        "unmap_region": {
+          "time": 0
+        },
+        "__anon_vma_prepare": {
+          "time": 0
+        },
+        "do_notify_resume": {
+          "time": 0.04
+        },
+        "futex_wait": {
+          "time": 0
+        },
+        "get_random_u16": {
+          "time": 0.05
+        },
+        "blkcg_maybe_throttle_current": {
+          "time": 0
+        },
+        "finish_task_switch.isra.0": {
+          "time": 0.15
+        },
+        "schedule": {
+          "time": 0.01
+        },
+        "futex_unqueue": {
+          "time": 0.05
+        },
+        "__futex_wait": {
+          "time": 0.03
+        },
+        "__schedule": {
+          "time": 0.01
+        },
+        "invoke_syscall.constprop.0": {
+          "time": 0
+        },
+        "sin@plt": {
+          "time": 0.01
+        },
+        "function3() [clone ._omp_fn.0]": {
+          "time": 0
+        },
+        "rmqueue": {
+          "time": 0
+        },
+        "function7() [clone ._omp_fn.0]": {
+          "time": 0
+        },
+        "_raw_spin_unlock_irq": {
+          "time": 0.01
+        },
+        "zap_pte_range": {
+          "time": 0
+        },
+        "el0_da": {
+          "time": 0
+        },
+        "__mod_memcg_lruvec_state": {
+          "time": 0
+        },
+        "fpsimd_load_state": {
+          "time": 0
+        },
+        "syscall": {
+          "time": 0
+        },
+        "0x0000000000019c98": {
+          "time": 0
+        },
+        "fpsimd_restore_current_state": {
+          "time": 0
+        },
+        "mem_cgroup_commit_charge": {
+          "time": 0
+        },
+        "handle_softirqs": {
+          "time": 0
+        },
+        "free_swap_cache": {
+          "time": 0
+        },
+        "update_sg_lb_stats": {
+          "time": 0
+        },
+        "0x00000000000202a0": {
+          "time": 0
+        },
+        "do_lookup_x": {
+          "time": 0
+        },
+        "perf_iterate_ctx": {
+          "time": 0
+        },
+        "wake_q_add_safe": {
+          "time": 0
+        },
+        "0x00000000000202dc": {
+          "time": 0
+        },
+        "0x00000000000202a8": {
+          "time": 0
+        },
+        "0x00000000000202e8": {
+          "time": 0
+        }
+      }
+    },
+    "estimate_core": {
+      "cores": 144,
+      "function_info": {
+        "(ApplicationTotal)": {
+          "time": 4.86,
+          "Adjusted": false
+        },
+        "pow@@GLIBC_2.29": {
+          "time": 1.4,
+          "Adjusted": false
+        },
+        "function7() [clone ._omp_fn.1]": {
+          "time": 1.34,
+          "Adjusted": true
+        },
+        "function9() [clone ._omp_fn.0]": {
+          "time": 0.39,
+          "Adjusted": true
+        },
+        "main._omp_fn.1": {
+          "time": 0.32,
+          "Adjusted": true
+        },
+        "function6() [clone ._omp_fn.0]": {
+          "time": 0.13,
+          "Adjusted": true
+        },
+        "__sin": {
+          "time": 0.18,
+          "Adjusted": false
+        },
+        "__cos": {
+          "time": 0.12,
+          "Adjusted": true
+        },
+        "log@@GLIBC_2.29": {
+          "time": 0.11,
+          "Adjusted": false
+        },
+        "function4() [clone ._omp_fn.0]": {
+          "time": 0.1,
+          "Adjusted": false
+        },
+        "function2() [clone ._omp_fn.0]": {
+          "time": 0.05,
+          "Adjusted": true
+        },
+        "function10() [clone ._omp_fn.0]": {
+          "time": 0.1,
+          "Adjusted": false
+        },
+        "exp@@GLIBC_2.29": {
+          "time": 0.07,
+          "Adjusted": false
+        },
+        "function7()": {
+          "time": 0.04,
+          "Adjusted": true
+        },
+        "function8() [clone ._omp_fn.0]": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "get_page_from_freelist": {
+          "time": 0.01,
+          "Adjusted": false
+        },
+        "__pi_clear_page": {
+          "time": 0.04,
+          "Adjusted": false
+        },
+        "_raw_spin_unlock_irqrestore": {
+          "time": 0.04,
+          "Adjusted": true
+        },
+        "exp@plt": {
+          "time": 0.02,
+          "Adjusted": true
+        },
+        "function5() [clone ._omp_fn.0]": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "function3()": {
+          "time": 0.02,
+          "Adjusted": true
+        },
+        "handle_mm_fault": {
+          "time": 0.01,
+          "Adjusted": false
+        },
+        "log@plt": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "cos@plt": {
+          "time": 0.01,
+          "Adjusted": false
+        },
+        "pow@plt": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "function3() [clone ._omp_fn.1]": {
+          "time": 0.01,
+          "Adjusted": false
+        },
+        "unmap_region": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "__anon_vma_prepare": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "do_notify_resume": {
+          "time": 0.05,
+          "Adjusted": true
+        },
+        "futex_wait": {
+          "time": 0.03,
+          "Adjusted": true
+        },
+        "get_random_u16": {
+          "time": 0.05,
+          "Adjusted": false
+        },
+        "blkcg_maybe_throttle_current": {
+          "time": 0.02,
+          "Adjusted": true
+        },
+        "finish_task_switch.isra.0": {
+          "time": 0.1,
+          "Adjusted": false
+        },
+        "schedule": {
+          "time": 0.04,
+          "Adjusted": true
+        },
+        "futex_unqueue": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "__futex_wait": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "__schedule": {
+          "time": 0.01,
+          "Adjusted": false
+        },
+        "invoke_syscall.constprop.0": {
+          "time": 0.01,
+          "Adjusted": true
+        },
+        "sin@plt": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "function3() [clone ._omp_fn.0]": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "rmqueue": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "function7() [clone ._omp_fn.0]": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "_raw_spin_unlock_irq": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "zap_pte_range": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "el0_da": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "__mod_memcg_lruvec_state": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "fpsimd_load_state": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "syscall": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "0x0000000000019c98": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "fpsimd_restore_current_state": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "mem_cgroup_commit_charge": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "handle_softirqs": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "free_swap_cache": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "update_sg_lb_stats": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "0x00000000000202a0": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "do_lookup_x": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "perf_iterate_ctx": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "wake_q_add_safe": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "0x00000000000202dc": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "0x00000000000202a8": {
+          "time": 0,
+          "Adjusted": false
+        },
+        "0x00000000000202e8": {
+          "time": 0,
+          "Adjusted": false
+        }
+      }
+    }
+  }
+}
