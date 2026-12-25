@@ -1,0 +1,5 @@
+# requirements.txt COPYRIGHT FUJITSU LIMITED 2026
+# SPDX-License-Identifier: Apache-2.0
+
+cudaq==0.15.1
+cuda-quantum-cu13==0.15.1
